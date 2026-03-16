@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glossario Interattivo</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        .search-bar {
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            margin-bottom: 30px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-sizing: border-box;
+            transition: border-color 0.3s;
+        }
+        .search-bar:focus {
+            outline: none;
+            border-color: #3498db;
+        }
+        details {
+            background: #fafbfc;
+            border: 1px solid #e1e4e8;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            padding: 10px 15px;
+            transition: background-color 0.2s ease;
+        }
+        details:hover {
+            background-color: #f1f3f5;
+        }
+        summary {
+            font-size: 1.2em;
+            font-weight: 600;
+            cursor: pointer;
+            color: #2980b9;
+            list-style: none;
+            display: flex;
+            align-items: center;
+        }
+        summary::-webkit-details-marker {
+            display: none;
+        }
+        summary::before {
+            content: "▶";
+            font-size: 0.8em;
+            margin-right: 10px;
+            color: #7f8c8d;
+            transition: transform 0.2s ease-in-out;
+        }
+        details[open] summary::before {
+            transform: rotate(90deg);
+        }
+        .content {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px dashed #ccc;
+        }
+        .section-title {
+            font-weight: bold;
+            color: #e67e22;
+            text-transform: uppercase;
+            font-size: 0.9em;
+            letter-spacing: 0.5px;
+            margin-bottom: 5px;
+            display: block;
+        }
+        .text-block {
+            margin-bottom: 15px;
+        }
+        ul {
+            margin: 5px 0 15px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Glossario </h1>
+    
+    <input type="text" id="searchInput" class="search-bar" placeholder="Cerca una parola..." onkeyup="filtraGlossario()">
+
+    <div id="glossaryList">
+
+        <details class="term-item">
+            <summary>Allocco</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    <ul>
+                        <li><strong>Zoologia:</strong> Uccello rapace notturno (Strix aluco) simile al gufo ma senza i ciuffi sulle orecchie, noto per il suo sguardo fisso e l'aspetto "serio"[cite: 1].</li>
+                        <li><strong>Figurato:</strong> Persona sciocca, goffa e credulona, che resta imbambolata o si lascia raggirare facilmente[cite: 1].</li>
+                    </ul>
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    Deriva dal latino tardo alucus, probabilmente legato a una radice onomatopeica che richiama il verso cupo del volatile[cite: 1].
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Cerusico</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    Il termine cerusico è l’antico nome del chirurgo, utilizzato in un’epoca in cui la chirurgia era considerata un’attività manuale e pratica, distinta dalla "medicina" teorica[cite: 1].
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    Deriva dal latino tardo chirurgĭcus, a sua volta dal greco cheirourgós, composto da: [cite: 1]
+                    <ul>
+                        <li>cheir- ( χείρ ): mano[cite: 1];</li>
+                        <li>-ergon ( ἔργον ): opera, lavoro[cite: 1].</li>
+                    </ul>
+                    Letteralmente significa quindi "colui che lavora con le mani". La trasformazione fonetica in italiano (da chirurgico a cerusico) è avvenuta attraverso il latino volgare[cite: 1].
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Corradore</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    Il termine identifica principalmente: [cite: 1]
+                    <ul>
+                        <li><strong>Artigiano:</strong> Colui che costruisce o ripara carri, barrocci e altri veicoli a trazione animale[cite: 1].</li>
+                        <li><strong>Carrettiere:</strong> In senso antico o regionale, indica chi guida il carro[cite: 1].</li>
+                    </ul>
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    La parola deriva dal latino carrarius (relativo al carro), a sua volta derivato da carrus (carro)[cite: 1]. La radice si è evoluta attraverso il suffisso -adore (o -atore), tipico dei nomi di mestiere che indicano l'agente di un'azione[cite: 1].
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Evanescente</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    Qualcosa che si affievolisce[cite: 1].
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    dal latino agg. [dal lat. evanescens - entis, part. pres. di evanescĕre «dileguarsi, svanire», der. di vanus «vuoto»][cite: 1].
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Fileja</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    È una pasta fatta in casa a base di semola di grano duro e acqua[cite: 1]. La sua forma caratteristica a vite (lunga circa 10-15 cm) si ottiene attorcigliando un pezzetto di pasta attorno al dinaculu (o virgula), un sottile rametto di sparto o un ferretto[cite: 1].
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    Il nome deriva dal verbo calabrese filaru (filare), che affonda le radici nel latino filare (derivato di filum, "filo")[cite: 1]. Il riferimento è chiaramente al gesto di "sfilare" o arrotolare la pasta attorno a un supporto[cite: 1].
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Forgiaru</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    Il forgiaru è l'artigiano che lavora i metalli alla forgia (la fucina)[cite: 1]. Tradizionalmente, il suo compito non era solo quello di forgiare utensili, ma anche di ferrare i cavalli e riparare attrezzi agricoli[cite: 1]. Spesso il termine è preceduto dall'appellativo di rispetto Mastru (Mastru forgiaru), a sottolineare la maestria necessaria per dominare il fuoco e il ferro[cite: 1].
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    La parola deriva direttamente dal sostantivo forgia (fucina), con l'aggiunta del suffisso -aru (dal latino -arius), tipico per indicare i nomi di mestiere[cite: 1].
+                    <ul>
+                        <li><strong>Radice:</strong> Deriva dal francese antico forge, che a sua volta risale al latino fabrica[cite: 1].</li>
+                        <li><strong>Evoluzione:</strong> Dal latino fabrica si è passati attraverso il provenzale faurga e il francese forge, giungendo poi nelle lingue italiche e nei dialetti del Sud durante le dominazioni normanna e angioina[cite: 1].</li>
+                    </ul>
+                    Mentre in italiano il termine "fabbro" ha prevalso, in molte zone del Sud il legame con lo strumento (la forgia) è rimasto impresso nel nome stesso della professione, rendendo forgiaru il termine d'uso comune per generazioni[cite: 1].
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Gerla</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    È un contenitore intrecciato (solitamente in vimini, castagno o nocciolo) che si porta sulle spalle grazie a due cinghie chiamate "vancali", proprio come uno zaino[cite: 1].
+                    <ul>
+                        <li><strong>Utilizzo:</strong> Storicamente usata dai contadini per trasportare legna, fieno, uva (durante la vendemmia), letame o funghi su terreni scoscesi dove i carri non potevano arrivare[cite: 1].</li>
+                        <li><strong>Simbolismo:</strong> È l'emblema della fatica rurale e del lavoro in montagna[cite: 1].</li>
+                    </ul>
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    L'origine è incerta, ma l'ipotesi più accreditata la lega al mondo latino: [cite: 1]
+                    <ul>
+                        <li>Deriva probabilmente dal latino gerŭla, a sua volta derivato dal verbo gerĕre (portare, trasportare)[cite: 1]. Il termine indicava originariamente "colei che porta" o "portatrice"[cite: 1].</li>
+                        <li>In alcune zone del Nord Italia, il termine ha radici simili nel dialetto (es. gepla o gerlo), mantenendo sempre il nesso con il trasporto a spalla[cite: 1].</li>
+                    </ul>
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Guardare in tralice</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    Significa guardare qualcuno o qualcosa lateralmente, senza girare il viso, ma solo muovendo gli occhi[cite: 1]. A seconda del contesto, può assumere diverse sfumature psicologiche: [cite: 1]
+                    <ul>
+                        <li><strong>Diffidenza o sospetto:</strong> Guardare qualcuno con circospezione[cite: 1].</li>
+                        <li><strong>Rancore o disprezzo:</strong> Uno sguardo torvo e ostile[cite: 1].</li>
+                        <li><strong>Pudore o timidezza:</strong> Guardare "con la coda dell'occhio" per non farsi notare[cite: 1].</li>
+                    </ul>
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    Il termine tralice (o traliccio) deriva dal latino trilix (trilicis), composto da tri- (tre) e licium (liccio, il filo della trama)[cite: 1]. In origine, il traliccio era un tipo di tessuto molto robusto caratterizzato da una trama a tre fili intrecciati in modo diagonale[cite: 1]. Proprio questa linea diagonale tipica del tessuto ha dato origine all'avverbio: guardare "in tralice" significa letteralmente guardare seguendo una linea diagonale o trasversale rispetto all'asse normale della vista[cite: 1].
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Incespica</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    <ul>
+                        <li><strong>Fisicamente:</strong> Inciampare leggermente, perdere l'equilibrio urtando un ostacolo con il piede senza necessariamente cadere[cite: 1].</li>
+                        <li><strong>Figurato:</strong> Esitare o sbagliare nel parlare (es. "incespicare sulle parole" o "sulla grammatica")[cite: 1].</li>
+                    </ul>
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    Composto dal prefisso in- e da una radice legata a cespo (latino caespes, "zolla di terra" o "cespuglio")[cite: 1]. Letteralmente significa "urtare contro un cespuglio o una zolla"[cite: 1].
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Mazzuolo</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    Arnese da lavoro: Indica un piccolo martello, spesso in legno, usato da falegnami o scalpellini[cite: 1]. In questo senso, deriva dal termine mazza (strumento per colpire)[cite: 1].
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    dal latino volgare mateola (o matteola)[cite: 1].
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Ozio</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    Inattività, inerzia[cite: 1].
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    Il termine deriva dal latino otium[cite: 1]. È interessante notare che la lingua latina definiva il lavoro e gli affari per sottrazione, ovvero come neg-otium (la negazione dell'ozio), a testimonianza del fatto che l'ozio fosse considerato lo stato primario e ideale dell'uomo libero[cite: 1].
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Pignata</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    Si tratta di una pentola di terracotta alta e profonda, solitamente dotata di due manici, utilizzata per le cotture lente vicino al fuoco del camino[cite: 1].
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    Deriva dal latino tardo pignatta, a sua volta legato a pinna (ala o merlo di muro) o più probabilmente al termine pignus (pegno, contenitore)[cite: 1]. Un'altra ipotesi la collega al latino pyxis (scatola/bosso), ma l'evoluzione più accreditata è quella legata alla forma "panciuta" tipica del vaso di terracotta[cite: 1].
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Putía</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    In dialetto siciliano (ma anche calabrese e salentino), la putìa è la tradizionale bottega o piccolo negozio di quartiere[cite: 1].
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    L'origine della parola è antica e riflette la storia multiculturale del Sud Italia: [cite: 1]
+                    <ul>
+                        <li><strong>Radice Greca:</strong> Deriva dal greco antico apothéke ( ἀποθήκη ), che significa "deposito", "magazzino" o "ripostiglio"[cite: 1].</li>
+                        <li><strong>Passaggio Latino:</strong> Attraverso il latino apothēca, la parola si è evoluta perdendo la sillaba iniziale (a-) e trasformandosi nel siciliano putìa[cite: 1].</li>
+                        <li><strong>Parentela linguistica:</strong> Dalla stessa radice greca derivano anche l'italiano bottega (attraverso una diversa evoluzione fonetica), il francese boutique e lo spagnolo bodega[cite: 1].</li>
+                    </ul>
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Salmastro</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    <ul>
+                        <li>Che contiene sale, ma in misura minore rispetto all'acqua di mare pura (es. l'acqua delle lagune o delle foci dei fiumi)[cite: 1].</li>
+                        <li>L'odore o il sapore tipico dell'aria di mare ricca di particelle saline e residui organici portati dal vento o dalle onde[cite: 1].</li>
+                    </ul>
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    Deriva dal latino salmister o salmaster, derivazione di sal (sale), con l'influenza del termine alaster (sgradevole)[cite: 1].
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Sangu du me sangu</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    Letteralmente tradotto come "sangue del mio sangue", il termine viene usato per indicare un legame viscerale e indissolubile: Legame di sangue: Si rivolge primariamente a figli, nipoti o fratelli per sottolineare l'appartenenza alla stessa famiglia[cite: 1].
+                    <ul>
+                        <li><strong>Vocativo affettivo:</strong> Viene usato come sinonimo di "tesoro mio" o "amore mio" verso persone per cui si prova un affetto "di pancia", profondo e protettivo[cite: 1].</li>
+                        <li><strong>Espressione di stima:</strong> In alcuni contesti (come a Catania), può essere rivolto anche ad amici fraterni per sancire un patto di lealtà assoluta[cite: 1].</li>
+                    </ul>
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    <ul>
+                        <li><strong>Sangu:</strong> Dal latino sanguis, sanguinis, che ha dato origine all'italiano "sangue"[cite: 1].</li>
+                        <li><strong>Origine biblica e letteraria:</strong> L'idea del sangue come veicolo della vita e dei tratti ereditari è antichissima[cite: 1]. L'espressione ricalca il biblico "osso delle mie ossa e carne della mia carne" (Genesi 2,23)[cite: 1].</li>
+                        <li><strong>Curiosità dantesca:</strong> Anche Dante Alighieri utilizza un'espressione simile nel Canto XV del Paradiso, quando il suo antenato Cacciaguida lo accoglie con la frase latina: "O sanguis meus", riconoscendolo appunto come suo discendente diretto[cite: 1].</li>
+                    </ul>
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Scannare</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    <ul>
+                        <li><strong>Significato letterale:</strong> Uccidere un animale o una persona recidendo la gola o le arterie del collo; sgozzare[cite: 1].</li>
+                        <li><strong>Significato figurato:</strong> Opprimere o angariare qualcuno in modo spietato, specialmente dal punto di vista economico (es. "le tasse ci scannano")[cite: 1].</li>
+                        <li><strong>Linguaggio iperbolico:</strong> Usato in espressioni colloquiali per minacciare scherzosamente o per rabbia (es. "se ti prendo ti scanno")[cite: 1].</li>
+                    </ul>
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    Il verbo deriva dal sostantivo canna (riferito alla "canna della gola"), preceduto dal prefisso s- con valore privativo o intensivo[cite: 1].
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Scarparu</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    Nella tradizione calabrese, lo scarparu non era solo chi riparava le scarpe, ma un vero artigiano che le costruiva su misura[cite: 1]. In senso ironico, talvolta si usa per indicare qualcuno che lavora in modo rozzo o poco rifinito (un "ciabattino")[cite: 1].
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    Deriva da scarpa, termine di origine incerta (forse germanica o dal tardo latino scarpus), con l'aggiunta del suffisso -aru (dal latino -arius), che indica il mestiere o l'agente[cite: 1].
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Schifazzo</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    Lo schifazzo (plurale schifazzi) è una storica imbarcazione a vela tipica della marineria siciliana, in particolare di quella trapanese, utilizzata tra il XVIII e l'inizio del XX secolo[cite: 1].
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    Il termine è un accrescitivo/peggiorativo di schifo, parola che deriva dal germanico skif o schiff, che significa genericamente "nave" o "imbarcazione"[cite: 1].
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Sciara</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    Indica l'accumulo di scorie vulcaniche, ovvero il campo di lava solidificata che si forma sulla pendice di un vulcano dopo un'eruzione[cite: 1]. Si presenta come una distesa nera, tagliente e porosa, su cui la vegetazione fatica a ricrescere (se non dopo secoli, partendo dai licheni)[cite: 1].
+                    <ul>
+                        <li><strong>Uso esteso:</strong> Per estensione, può indicare anche il sentiero o la strada scoscesa che attraversa questi depositi lavici[cite: 1].</li>
+                    </ul>
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    Deriva dall'arabo ša‘ra, che significa letteralmente "terra incolta", "macchia" o "luogo arido e sterile"[cite: 1].
+                </div>
+            </div>
+        </details>
+
+        <details class="term-item">
+            <summary>Scirocco</summary>
+            <div class="content">
+                <div class="text-block">
+                    <span class="section-title">Definizione</span>
+                    Vento caldo che proviene da Sud-Est[cite: 1].
+                </div>
+                <div class="text-block">
+                    <span class="section-title">Etimologia</span>
+                    dall'arabo shurhūq o sharq, che significa "oriente" o "luogo dove sorge il sole"[cite: 1].
+                </div>
+            </div>
+        </details>
+
+    </div>
+</div>
+
+<script>
+    function filtraGlossario() {
+        const input = document.getElementById('searchInput');
+        const filter = input.value.toLowerCase();
+        const items = document.getElementsByClassName('term-item');
+
+        for (let i = 0; i < items.length; i++) {
+            const summaryText = items[i].querySelector('summary').innerText;
+            if (summaryText.toLowerCase().includes(filter)) {
+                items[i].style.display = "";
+            } else {
+                items[i].style.display = "none";
+            }
+        }
+    }
+</script>
+
+</body>
+</html>
